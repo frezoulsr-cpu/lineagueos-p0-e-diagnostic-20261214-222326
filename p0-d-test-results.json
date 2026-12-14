@@ -1,0 +1,112 @@
+{
+  "S23_Ultra_M11.1": {
+    "device": "S23_Ultra",
+    "apk": "M11.1",
+    "timestamp": "2026-12-14T22:14:56.557346",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "2 (50.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "46.3\u00b0C"
+    },
+    "presentation_modes": {},
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  },
+  "S23_Ultra_M15.4-A": {
+    "device": "S23_Ultra",
+    "apk": "M15.4-A",
+    "timestamp": "2026-12-14T22:15:17.203468",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "2 (50.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "48.7\u00b0C"
+    },
+    "presentation_modes": {
+      "portrait": "tested",
+      "landscape": "tested",
+      "split_screen": "tested",
+      "floating": "tested",
+      "picture_in_picture": "tested",
+      "full_screen": "tested",
+      "immersive": "tested",
+      "multi_window": "tested",
+      "desktop_mode": "tested"
+    },
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  },
+  "S21_Ultra_M10.1-Q": {
+    "device": "S21_Ultra",
+    "apk": "M10.1-Q",
+    "timestamp": "2026-12-14T22:15:55.556308",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "3 (75.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "unknown"
+    },
+    "presentation_modes": {},
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  },
+  "S21_Ultra_M15.4-A": {
+    "device": "S21_Ultra",
+    "apk": "M15.4-A",
+    "timestamp": "2026-12-14T22:16:24.012666",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "3 (75.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "unknown"
+    },
+    "presentation_modes": {
+      "portrait": "tested",
+      "landscape": "tested",
+      "split_screen": "tested",
+      "floating": "tested",
+      "picture_in_picture": "tested",
+      "full_screen": "tested",
+      "immersive": "tested",
+      "multi_window": "tested",
+      "desktop_mode": "tested"
+    },
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  },
+  "Tab_S7_FE_M10.1-Q": {
+    "device": "Tab_S7_FE",
+    "apk": "M10.1-Q",
+    "timestamp": "2026-12-14T22:17:07.693108",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "3 (75.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "-40.0\u00b0C"
+    },
+    "presentation_modes": {},
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  },
+  "Tab_S7_FE_M11.1": {
+    "device": "Tab_S7_FE",
+    "apk": "M11.1",
+    "timestamp": "2026-12-14T22:17:27.640699",
+    "performance": {
+      "fps": "~0 fps",
+      "janky_frames": "2 (50.00%)",
+      "gpu_performance": "unknown",
+      "thermal_status": "-40.0\u00b0C"
+    },
+    "presentation_modes": {},
+    "status": "completed",
+    "install_status": "success",
+    "screenshot": "success"
+  }
+}
